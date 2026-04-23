@@ -1,0 +1,10 @@
+// examples/demo.ltl — runnable demo for ltl_needleman_wunsch
+
+import std::io
+use ltl_needleman_wunsch as lib
+
+fn main() {
+    io::println("ltl_needleman_wunsch demo starting...")
+    let result = lib::main() |> io::inspect()
+    io::println("demo complete")
+}
